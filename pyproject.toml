@@ -5,12 +5,12 @@ description = "YouTube URL resolver and proxy service for VRChat video players"
 readme = "README.md"
 requires-python = ">=3.15.2"
 dependencies = [
-    "fastapi>=0.163.0,<0.163.1",
+    "fastapi>=0.165.0,<0.165.1",
     "yt-dlp>=2026.10.26,<2026.10.27",
     "yt-dlp-ejs>=0.8.0,<0.8.1",
     "redis>=8.1.0,<8.1.1",
     "uvicorn[standard]>=0.54.0,<0.54.1",
-    "pydantic>=2.14.3,<3.0.0",
+    "pydantic>=2.14.4,<3.0.0",
     "pydantic-settings>=2.16.3,<3.0.0",
     "python-dotenv>=1.2.4,<2.0.0",
     "slowapi>=0.1.10,<0.2.0",
@@ -23,7 +23,7 @@ dev = [
     "pytest-asyncio>=1.5.0,<2.0.0",
     "pytest-cov>=7.1.0,<8.0.0",
     "pytest-mock>=3.17.0,<4.0.0",
-    "ruff>=0.17.5,<0.17.6",
+    "ruff>=0.17.6,<0.17.7",
     "httpx2>=2.16.2,<3.0.0",
     "fakeredis>=2.40.0,<3.0.0",
 ]
